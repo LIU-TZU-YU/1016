@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+</head>
+<body>
+    <a href="{{ url_for('index') }}">← 返回首頁</a>
+    <h1>{{ post.title }}</h1>
+    <p>作者：{{ post.author }}</p>
+    <hr>
+    <p>{{ post.content }}</p>
+</body>
+</html>

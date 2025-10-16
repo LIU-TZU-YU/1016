@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>簡易部落格</title>
+</head>
+<body>
+    <h1>我的 Flask 部落格</h1>
+
+    {% for post in posts %}
+        <div style="margin-bottom: 20px;">
+            <h2><a href="{{ url_for('post', post_id=post.id) }}">{{ post.title }}</a></h2>
+            <p>作者：{{ post.author }}</p>
+            <p>{{ post.content[:60] }}...</p>
+        </div>
+    {% endfor %}
+</body>
+</html>
